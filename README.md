@@ -1,4 +1,5 @@
-![Uploading image.png…]()
+<img width="1672" height="941" alt="750db69a-a15c-4dba-a178-d7201290a13f" src="https://github.com/user-attachments/assets/7c9f7328-2157-4a44-ad98-caee2a7c7733" />
+
 
 # Astra (tryastra.fun)
 
